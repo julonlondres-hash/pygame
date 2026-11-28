@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprende a Programar desde Cero</title>
+    <link rel="stylesheet" href="stylo/index.css">
+</head>
+
+<body>
+
+
+    <header class="encabezado">
+
+        <div class="logo">
+            <h1>CodeDesdeCero</h1>
+        </div>
+
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="#cursos">Cursos</a>
+            <a href="#ejemplos">Ejemplos</a>
+            <a href="#ejercicios">Ejercicios</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section>
+            <h2>¡Bienvenido al mundo de la programación!</h2>
+            <p>Aprende a crear páginas web desde cero.</p>
+            <button>Comenzar a aprender</button>
+        </section>
+
+
+        <section class="cursos">
+
+            <h2>¿Sobre qué quieres aprender?</h2>
+
+            <div class="contenedor-cursos">
+
+                <div class="tarjeta">
+                    <img src="download.png" alt="Logo HTML">
+                    <h3>HTML</h3>
+                    <p>Aprende a crear la estructura de páginas web.</p>
+                    <a href="html.html">Comenzar curso</a>
+                </div>
+
+                <div class="tarjeta">
+                    <img src="download (2).png" alt="Logo CSS">
+                    <h3>CSS</h3>
+                    <p>Aprende a diseñar páginas web modernas.</p>
+                    <a href="css.html">Comenzar curso</a>
+                </div>
+
+                <div class="tarjeta">
+                    <img src="julo.png" alt="Logo JavaScript">
+                    <h3>JavaScript</h3>
+                    <p>Aprende a darle vida a tus páginas web.</p>
+                    <a href="javascript.html">Comenzar curso</a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Sección de ejemplos -->
+
+        <section class="ejemplos" id="ejemplos">
+
+            <h2>Aprende con ejemplos</h2>
+
+            <p class="descripcion">
+                Descubre cómo funciona la programación
+                con ejemplos sencillos.
+            </p>
+
+            <div class="contenedor-ejemplos">
+
+                <div class="ejemplo">
+                    <h3>Ejemplo de HTML</h3>
+
+                    <pre><code>&lt;h1&gt;Hola mundo&lt;/h1&gt;
+&lt;p&gt;Estoy aprendiendo HTML&lt;/p&gt;</code></pre>
+
+                    <p>HTML permite crear la estructura de una página.</p>
+                </div>
+
+                <div class="ejemplo">
+                    <h3>Ejemplo de CSS</h3>
+
+                    <pre><code>h1 {
+    color: blue;
+    font-size: 30px;
+}</code></pre>
+
+                    <p>CSS permite cambiar el diseño de una página.</p>
+                </div>
+
+                <div class="ejemplo">
+                    <h3>Ejemplo de JavaScript</h3>
+
+                    <pre><code>alert("Hola mundo");</code></pre>
+
+                    <p>JavaScript permite agregar interactividad.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Sección de ejercicios -->
+
+        <section class="ejercicios" id="ejercicios">
+
+            <h2>¡Pon a prueba tus conocimientos!</h2>
+
+            <p class="descripcion">
+                Practica lo que has aprendido con nuestros ejercicios.
+            </p>
+
+            <div class="contenedor-ejercicios">
+
+                <div class="tarjeta-ejercicio">
+                    <h3>Ejercicios de HTML</h3>
+                    <p>Practica creando estructuras de páginas web.</p>
+                    <a href="html.html">Practicar HTML</a>
+                </div>
+
+                <div class="tarjeta-ejercicio">
+                    <h3>Ejercicios de CSS</h3>
+                    <p>Practica diseñando páginas web modernas.</p>
+                    <a href="css.html">Practicar CSS</a>
+                </div>
+
+                <div class="tarjeta-ejercicio">
+                    <h3>Ejercicios de JavaScript</h3>
+                    <p>Practica creando funciones e interactividad.</p>
+                    <a href="javascript.html">Practicar JavaScript</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="cuestionarios" id="cuestionarios">
+
+            <h2>Cuestionarios de programación</h2>
+
+            <p class="descripcion">
+                Comprueba cuánto has aprendido respondiendo estas preguntas.
+            </p>
+
+            <div class="contenedor-cuestionarios">
+
+                <!-- Cuestionario de HTML -->
+                <div class="tarjeta-cuestionario" data-correct="b">
+
+                    <h3>Cuestionario de HTML</h3>
+
+                    <p>¿Qué etiqueta se utiliza para crear un párrafo?</p>
+
+                    <label>
+                        <input type="radio" name="html" value="a">
+                        &lt;h1&gt;
+                    </label>
+
+                    <label>
+                        <input type="radio" name="html" value="b">
+                        &lt;p&gt;
+                    </label>
+
+                    <label>
+                        <input type="radio" name="html" value="c">
+                        &lt;img&gt;
+                    </label>
+
+                    <button class="comprobar">Comprobar respuesta</button>
+
+                    <p class="resultado"></p>
+
+                </div>
+
+                <!-- Cuestionario de CSS -->
+                <div class="tarjeta-cuestionario" data-correct="a">
+
+                    <h3>Cuestionario de CSS</h3>
+
+                    <p>¿Qué propiedad cambia el color del texto?</p>
+
+                    <label>
+                        <input type="radio" name="css" value="a">
+                        color
+                    </label>
+
+                    <label>
+                        <input type="radio" name="css" value="b">
+                        margin
+                    </label>
+
+                    <label>
+                        <input type="radio" name="css" value="c">
+                        display
+                    </label>
+
+                    <button class="comprobar">Comprobar respuesta</button>
+
+                    <p class="resultado"></p>
+
+                </div>
+
+                <!-- Cuestionario de JavaScript -->
+                <div class="tarjeta-cuestionario" data-correct="c">
+
+                    <h3>Cuestionario de JavaScript</h3>
+
+                    <p>¿Qué instrucción muestra un mensaje de alerta?</p>
+
+                    <label>
+                        <input type="radio" name="javascript" value="a">
+                        console.log()
+                    </label>
+
+                    <label>
+                        <input type="radio" name="javascript" value="b">
+                        document.write()
+                    </label>
+
+                    <label>
+                        <input type="radio" name="javascript" value="c">
+                        alert()
+                    </label>
+
+                    <button class="comprobar">Comprobar respuesta</button>
+
+                    <p class="resultado"></p>
+
+                </div>
+
+            </div>
+
+        </section>
+        <p id="contador-correctas">
+            Respuestas correctas: 0
+        </p>
+
+        <script src="js/javascript.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso completo de HTML</title>
+    <link rel="stylesheet" href="stylo/html.css">
+</head>
+<body>
+
+    <header>
+        <h1>Curso completo de HTML</h1>
+        <p>Aprende HTML desde cero hasta avanzado.</p>
+        <a href="index.html">Volver al inicio</a>
+    </header>
+
+    <button id="alternar-menu" class="boton-menu" type="button">
+        ☰ menú
+    </button>
+
+    <aside id="menu-lateral" class="menu-lateral">
+        <div class="encabezado-menu">
+            <h2>Curso HTML</h2>
+            <button id="cerrar-menu" type="button" aria-label="Cerrar menú">✕</button>
+        </div>
+        <nav class="opciones-menu" aria-label="Módulos del curso">
+            <a href="#fundamentos">01. Fundamentos</a>
+            <a href="#textos">02. Textos</a>
+            <a href="#enlaces">03. Enlaces e imágenes</a>
+            <a href="#listas">04. Listas y tablas</a>
+            <a href="#formularios">05. Formularios</a>
+            <a href="#semantica">06. HTML semántico</a>
+            <a href="#avanzado">07. HTML avanzado</a>
+            <a href="#evaluacion">08. Evaluación y proyectos</a>
+            <a href="#laboratorio">Laboratorio HTML</a>
+        </nav>
+    </aside>
+
+    <main>
+        <section id="fundamentos">
+            <h2>MÓDULO 1: Fundamentos de HTML</h2>
+            <p>En este módulo conocerás qué es HTML, cómo interpreta el navegador sus etiquetas y cómo se organiza un documento web. No necesitas experiencia previa.</p>
+
+            <h3>Lección 1: ¿Qué es HTML?</h3>
+            <p>HTML significa <strong>HyperText Markup Language</strong>, o Lenguaje de Marcado de Hipertexto. Es el lenguaje que usamos para organizar el contenido de una página: títulos, párrafos, imágenes, enlaces, listas y formularios.</p>
+            <p>Piensa en una página web como una casa: HTML representa su estructura y sus habitaciones; CSS se ocupa de la apariencia; JavaScript agrega acciones y comportamiento.</p>
+            <p>HTML no es un lenguaje de programación tradicional: es un lenguaje de marcado porque describe la estructura y el significado del contenido.</p>
+
+            <h3>Lección 2: Historia y evolución de HTML</h3>
+            <p>Tim Berners-Lee creó HTML a comienzos de la década de 1990 para compartir documentos mediante la web. Con el tiempo aparecieron nuevas versiones y elementos para crear páginas más completas. Hoy se utiliza el estándar HTML moderno, que incluye elementos semánticos, formularios y contenido multimedia.</p>
+
+            <h3>Lección 3: ¿Para qué sirve HTML?</h3>
+            <p>HTML sirve para construir la estructura del contenido que el navegador presenta al visitante.</p>
+            <ul>
+                <li>Crear títulos y párrafos.</li>
+                <li>Agregar imágenes, audio y video.</li>
+                <li>Conectar páginas mediante enlaces.</li>
+                <li>Organizar información en listas y tablas.</li>
+                <li>Crear formularios para recibir datos.</li>
+                <li>Dar significado a las distintas partes de una página.</li>
+            </ul>
+
+            <h3>Lección 4: ¿Cómo funciona HTML?</h3>
+            <p>Escribes el contenido y las etiquetas en un archivo con extensión <code>.html</code>. Cuando abres ese archivo en un navegador, el navegador lee el documento, interpreta las etiquetas y construye la página que ves en pantalla.</p>
+            <p>Por ejemplo, cuando encuentra <code>&lt;h1&gt;</code>, entiende que el contenido es un encabezado principal. Cuando encuentra <code>&lt;p&gt;</code>, entiende que es un párrafo.</p>
+
+            <h3>Lección 5: ¿Qué son las etiquetas?</h3>
+            <p>Una etiqueta es una marca escrita entre los signos menor que (<code>&lt;</code>) y mayor que (<code>&gt;</code>). Le indica al navegador qué tipo de contenido está leyendo.</p>
+            <p>La mayoría tiene una etiqueta de apertura y otra de cierre. La etiqueta de cierre lleva una barra inclinada (<code>/</code>).</p>
+            <pre><code>&lt;p&gt;Estoy aprendiendo HTML.&lt;/p&gt;</code></pre>
+            <ul>
+                <li><code>&lt;p&gt;</code>: abre el párrafo.</li>
+                <li><code>Estoy aprendiendo HTML.</code>: es el contenido que verá el visitante.</li>
+                <li><code>&lt;/p&gt;</code>: cierra el párrafo.</li>
+            </ul>
+            <p>El navegador interpreta las etiquetas; normalmente no muestra los signos de las etiquetas como parte del texto de la página.</p>
+
+            <h3>Lección 6: ¿Qué es un elemento HTML?</h3>
+            <p>Un elemento es la unidad completa de HTML. Normalmente incluye etiqueta de apertura, contenido y etiqueta de cierre.</p>
+            <pre><code>&lt;h2&gt;Mi primer título&lt;/h2&gt;</code></pre>
+            <p>En este ejemplo, todo el conjunto es el elemento. Algunos elementos son vacíos: no contienen texto ni necesitan etiqueta de cierre, como <code>&lt;img&gt;</code> y <code>&lt;br&gt;</code>.</p>
+
+            <h3>Lección 7: ¿Qué son los atributos?</h3>
+            <p>Los atributos agregan información o configuraciones a un elemento. Se escriben dentro de la etiqueta de apertura y suelen tener la forma <code>nombre="valor"</code>.</p>
+            <pre><code>&lt;img src="foto.jpg" alt="Una fotografía"&gt;</code></pre>
+            <ul>
+                <li><code>src</code>: indica dónde está el archivo de imagen.</li>
+                <li><code>alt</code>: ofrece una descripción alternativa de la imagen.</li>
+            </ul>
+            <p>El navegador usa esos valores para saber qué imagen cargar y qué descripción ofrecer si la imagen no se puede ver o si alguien utiliza un lector de pantalla.</p>
+
+            <h3>Lección 8: Estructura de un documento HTML</h3>
+            <p>Un documento HTML tiene una estructura básica. Cada parte cumple una función diferente:</p>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Mi primera página&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hola mundo&lt;/h1&gt;
+    &lt;p&gt;Mi primera página web.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            <ul>
+                <li><code>&lt;!DOCTYPE html&gt;</code>: indica al navegador que el documento utiliza HTML moderno.</li>
+                <li><code>&lt;html lang="es"&gt;</code>: contiene todo el documento e indica que su idioma principal es español.</li>
+                <li><code>&lt;head&gt;</code>: contiene información de configuración que normalmente no aparece como contenido de la página.</li>
+                <li><code>&lt;meta charset="UTF-8"&gt;</code>: permite representar correctamente letras y símbolos.</li>
+                <li><code>&lt;meta name="viewport"&gt;</code>: ayuda a que la página se adapte al ancho de la pantalla.</li>
+                <li><code>&lt;title&gt;</code>: define el título que aparece en la pestaña del navegador.</li>
+                <li><code>&lt;body&gt;</code>: contiene el contenido visible de la página.</li>
+            </ul>
+
+            <h3>Lección 9: Comentarios en HTML</h3>
+            <p>Un comentario es una nota para quien lee o mantiene el código. El navegador no lo presenta como contenido visible.</p>
+            <pre><code>&lt;!-- Esta nota explica la siguiente sección --&gt;
+&lt;h2&gt;Sobre nosotros&lt;/h2&gt;</code></pre>
+            <p><code>&lt;!--</code> inicia el comentario y <code>--&gt;</code> lo termina. Puedes usarlo para organizar el archivo o dejar recordatorios.</p>
+        </section>
+
+        <section id="textos">
+            <h2>MÓDULO 2: Textos y contenido</h2>
+            <p>Aprenderás a crear títulos, párrafos y textos con diferentes significados. En cada ejemplo observa cómo cambia la presentación o la función del contenido.</p>
+
+            <h3>Lección 10: Encabezados H1 hasta H6</h3>
+            <p>Los encabezados identifican títulos y subtítulos. Existen seis niveles: <code>&lt;h1&gt;</code> es el nivel principal y <code>&lt;h6&gt;</code> el de menor nivel. Se usan para organizar el tema, no solamente para cambiar el tamaño de la letra.</p>
+            <pre><code>&lt;h1&gt;Título principal&lt;/h1&gt;
+&lt;h2&gt;Tema principal&lt;/h2&gt;
+&lt;h3&gt;Subtema&lt;/h3&gt;
+&lt;h4&gt;Apartado&lt;/h4&gt;
+&lt;h5&gt;Detalle&lt;/h5&gt;
+&lt;h6&gt;Detalle de menor nivel&lt;/h6&gt;</code></pre>
+            <p><strong>Cómo funciona:</strong> el navegador reconoce cada nivel como un encabezado. Por defecto suele mostrar los niveles superiores con letras más grandes. Utiliza los niveles en orden lógico para que el contenido sea fácil de recorrer.</p>
+            <div class="ejemplo-resultado"><strong>Resultado aproximado:</strong><h1>Un título H1</h1><h2>Un título H2</h2><h3>Un título H3</h3></div>
+
+            <h3>Lección 11: Párrafos — etiqueta &lt;p&gt;</h3>
+            <p><strong>¿Para qué sirve?</strong> Para agrupar una o varias oraciones en un bloque de texto.</p>
+            <p><strong>¿Cómo funciona?</strong> El navegador comienza un bloque cuando encuentra <code>&lt;p&gt;</code> y lo termina al encontrar <code>&lt;/p&gt;</code>. Normalmente deja un espacio antes y después del párrafo.</p>
+            <pre><code>&lt;p&gt;Estoy aprendiendo a crear páginas web.&lt;/p&gt;</code></pre>
+            <ul><li><code>&lt;p&gt;</code>: inicia el párrafo.</li><li>El texto del medio: es lo que leerá el visitante.</li><li><code>&lt;/p&gt;</code>: termina el párrafo.</li></ul>
+            <div class="ejemplo-resultado"><p>Estoy aprendiendo a crear páginas web.</p></div>
+
+            <h3>Lección 12: Negritas y cursivas</h3>
+            <p>Estas etiquetas permiten señalar importancia, énfasis o una diferencia de presentación. Aunque algunas se ven parecidas, no significan exactamente lo mismo.</p>
+
+            <h4>Etiqueta &lt;strong&gt; — importancia</h4>
+            <p><strong>Cómo funciona:</strong> marca el texto como importante. Los navegadores normalmente lo muestran en negrita y las tecnologías de asistencia pueden comunicar esa importancia.</p>
+            <pre><code>&lt;strong&gt;Lee las instrucciones antes de continuar.&lt;/strong&gt;</code></pre>
+            <p><strong>Partes:</strong> <code>&lt;strong&gt;</code> abre el texto importante; la frase es el contenido; <code>&lt;/strong&gt;</code> cierra el elemento.</p>
+            <div class="ejemplo-resultado"><strong>Lee las instrucciones antes de continuar.</strong></div>
+
+            <h4>Etiqueta &lt;em&gt; — énfasis</h4>
+            <p><strong>Cómo funciona:</strong> indica que una palabra o frase debe recibir énfasis al leerla. Normalmente se muestra en cursiva.</p>
+            <pre><code>&lt;p&gt;Debes entregar el trabajo &lt;em&gt;mañana&lt;/em&gt;.&lt;/p&gt;</code></pre>
+            <p><strong>Partes:</strong> <code>&lt;em&gt;</code> inicia el énfasis; <code>mañana</code> es la palabra enfatizada; <code>&lt;/em&gt;</code> lo termina.</p>
+            <div class="ejemplo-resultado"><p>Debes entregar el trabajo <em>mañana</em>.</p></div>
+
+            <h4>Etiqueta &lt;b&gt; — destacar visualmente</h4>
+            <p><strong>Cómo funciona:</strong> llama la atención sobre un fragmento sin decir que sea más importante. Por defecto suele aparecer en negrita.</p>
+            <pre><code>&lt;p&gt;Palabra clave: &lt;b&gt;HTML&lt;/b&gt;.&lt;/p&gt;</code></pre>
+            <p><strong>Partes:</strong> <code>&lt;b&gt;</code> comienza el fragmento destacado; <code>HTML</code> es el texto; <code>&lt;/b&gt;</code> lo cierra.</p>
+            <div class="ejemplo-resultado"><p>Palabra clave: <b>HTML</b>.</p></div>
+
+            <h4>Etiqueta &lt;i&gt; — voz o estilo diferente</h4>
+            <p><strong>Cómo funciona:</strong> representa una expresión con una voz o estilo diferente, por ejemplo un término técnico, una expresión en otro idioma o el título de una obra. Por defecto suele mostrarse en cursiva.</p>
+            <pre><code>&lt;p&gt;La expresión &lt;i&gt;per se&lt;/i&gt; viene del latín.&lt;/p&gt;</code></pre>
+            <p><strong>Partes:</strong> <code>&lt;i&gt;</code> abre el fragmento; <code>per se</code> es el texto; <code>&lt;/i&gt;</code> lo cierra.</p>
+            <div class="ejemplo-resultado"><p>La expresión <i>per se</i> viene del latín.</p></div>
+            <p><strong>Recuerda:</strong> <code>strong</code> y <code>em</code> aportan significado; <code>b</code> e <code>i</code> señalan un tipo de presentación o voz sin añadir por sí solas importancia o énfasis.</p>
+
+            <h3>Lección 13: Saltos de línea y separadores</h3>
+            <h4>Etiqueta &lt;br&gt; — salto de línea</h4>
+            <p><strong>Cómo funciona:</strong> obliga a continuar el texto en la línea siguiente sin iniciar un párrafo nuevo. Es un elemento vacío: no lleva etiqueta de cierre.</p>
+            <pre><code>&lt;p&gt;Primera línea&lt;br&gt;Segunda línea&lt;/p&gt;</code></pre>
+            <div class="ejemplo-resultado"><p>Primera línea<br>Segunda línea</p></div>
+            <h4>Etiqueta &lt;hr&gt; — separación temática</h4>
+            <p><strong>Cómo funciona:</strong> representa un cambio o separación temática entre partes del contenido. El navegador suele mostrar una línea horizontal. También es un elemento vacío.</p>
+            <pre><code>&lt;p&gt;Tema uno&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Tema dos&lt;/p&gt;</code></pre>
+            <div class="ejemplo-resultado"><p>Tema uno</p><hr><p>Tema dos</p></div>
+
+            <h3>Lección 14: Otras etiquetas de texto</h3>
+            <h4>Etiqueta &lt;mark&gt; — texto resaltado</h4>
+            <p><strong>Cómo funciona:</strong> señala un fragmento relevante en el contexto actual. Los navegadores suelen mostrarlo con un fondo resaltado.</p>
+            <pre><code>&lt;p&gt;Recuerda estudiar &lt;mark&gt;las etiquetas&lt;/mark&gt;.&lt;/p&gt;</code></pre>
+            <div class="ejemplo-resultado"><p>Recuerda estudiar <mark>las etiquetas</mark>.</p></div>
+            <h4>Etiqueta &lt;small&gt; — letra pequeña o nota</h4>
+            <p><strong>Cómo funciona:</strong> representa comentarios secundarios, aclaraciones o letra pequeña. El navegador normalmente reduce su tamaño.</p>
+            <pre><code>&lt;small&gt;Última actualización: noviembre de 2026.&lt;/small&gt;</code></pre>
+            <div class="ejemplo-resultado"><small>Última actualización: noviembre de 2026.</small></div>
+            <h4>Etiqueta &lt;del&gt; — contenido eliminado</h4>
+            <p><strong>Cómo funciona:</strong> indica que un texto fue eliminado o ya no forma parte de la información vigente. Normalmente aparece tachado.</p>
+            <pre><code>&lt;p&gt;Precio anterior: &lt;del&gt;RD$ 900&lt;/del&gt;&lt;/p&gt;</code></pre>
+            <div class="ejemplo-resultado"><p>Precio anterior: <del>RD$ 900</del></p></div>
+            <h4>Etiqueta &lt;code&gt; — fragmento de código</h4>
+            <p><strong>Cómo funciona:</strong> identifica texto que representa código de computadora. Los navegadores suelen mostrarlo con una fuente de ancho fijo.</p>
+            <pre><code>&lt;p&gt;Escribe &lt;code&gt;console.log("Hola")&lt;/code&gt; en JavaScript.&lt;/p&gt;</code></pre>
+            <div class="ejemplo-resultado"><p>Escribe <code>console.log("Hola")</code> en JavaScript.</p></div>
+        </section>
+
+        <section id="enlaces">
+            <h2>MÓDULO 3: Enlaces e imágenes</h2>
+            <p>Aprenderás a conectar páginas y a mostrar imágenes. En este módulo es importante entender los atributos, porque indican el destino o el archivo que se utilizará.</p>
+
+            <h3>Lección 15: Crear enlaces — etiqueta &lt;a&gt;</h3>
+            <p><strong>¿Para qué sirve?</strong> Para crear un enlace que lleva a otra página, archivo o parte de la misma página.</p>
+            <p><strong>¿Cómo funciona?</strong> El navegador convierte el contenido que está dentro de <code>&lt;a&gt;</code> en un enlace. El atributo <code>href</code> indica el destino.</p>
+            <pre><code>&lt;a href="https://www.wikipedia.org"&gt;Visitar Wikipedia&lt;/a&gt;</code></pre>
+            <ul><li><code>&lt;a&gt;</code>: abre el enlace.</li><li><code>href</code>: atributo que contiene la dirección de destino.</li><li><code>Visitar Wikipedia</code>: texto que la persona puede pulsar.</li><li><code>&lt;/a&gt;</code>: cierra el enlace.</li></ul>
+            <div class="ejemplo-resultado"><a href="https://www.wikipedia.org" target="_blank" rel="noopener noreferrer">Visitar Wikipedia (ejemplo)</a></div>
+
+            <h3>Lección 16: Atributos de los enlaces</h3>
+            <h4>Atributo href</h4>
+            <p>Contiene la dirección a la que llevará el enlace. Puede ser una dirección web, una ruta a otro archivo o un identificador de sección.</p>
+            <pre><code>&lt;a href="#fundamentos"&gt;Ir a Fundamentos&lt;/a&gt;</code></pre>
+            <h4>Atributo target</h4>
+            <p>Indica dónde abrir el destino. El valor <code>_blank</code> solicita abrirlo en una pestaña o ventana nueva.</p>
+            <pre><code>&lt;a href="https://www.wikipedia.org" target="_blank" rel="noopener noreferrer"&gt;
+    Abrir en otra pestaña
+&lt;/a&gt;</code></pre>
+            <p><code>rel="noopener noreferrer"</code> añade protección y evita compartir información de referencia con la página abierta.</p>
+
+            <h3>Lección 17: Insertar imágenes — etiqueta &lt;img&gt;</h3>
+            <p><strong>¿Para qué sirve?</strong> Para mostrar una imagen dentro de la página.</p>
+            <p><strong>¿Cómo funciona?</strong> El navegador utiliza <code>src</code> para localizar el archivo y <code>alt</code> como descripción alternativa. Es un elemento vacío y no necesita etiqueta de cierre.</p>
+            <pre><code>&lt;img src="imagenes/foto.jpg" alt="Una montaña al amanecer" width="300"&gt;</code></pre>
+            <ul><li><code>src</code>: ruta del archivo de imagen.</li><li><code>alt</code>: descripción útil si la imagen no carga y para lectores de pantalla.</li><li><code>width</code>: ancho solicitado para la imagen, en este caso 300 píxeles.</li></ul>
+            <p>La ruta debe coincidir con la ubicación y el nombre real del archivo en tu proyecto.</p>
+
+            <h3>Lección 18: Rutas de archivos</h3>
+            <p>Una ruta indica dónde está guardado un archivo. Una ruta relativa se calcula desde la ubicación del documento HTML.</p>
+            <pre><code>&lt;!-- Archivo dentro de una carpeta llamada imagenes --&gt;
+&lt;img src="imagenes/foto.jpg" alt="Foto"&gt;
+
+&lt;!-- Subir un nivel de carpeta --&gt;
+&lt;img src="../foto.jpg" alt="Foto"&gt;
+
+&lt;!-- Imagen alojada en una dirección web --&gt;
+&lt;img src="https://ejemplo.com/foto.jpg" alt="Foto"&gt;</code></pre>
+            <p><code>imagenes/foto.jpg</code> entra en la carpeta <code>imagenes</code>; <code>../</code> sube a la carpeta anterior; una dirección que comienza con <code>https://</code> busca el recurso en Internet.</p>
+        </section>
+
+        <section id="listas">
+            <h2>MÓDULO 4: Listas y tablas</h2>
+            <p>Las listas agrupan elementos relacionados. Las tablas organizan datos en filas y columnas. Cada etiqueta tiene una tarea específica.</p>
+
+            <h3>Lección 19: Listas ordenadas — &lt;ol&gt; y &lt;li&gt;</h3>
+            <h4>Etiqueta &lt;ol&gt;</h4>
+            <p><strong>Cómo funciona:</strong> crea una lista en la que el orden importa. El navegador numera sus elementos automáticamente.</p>
+            <h4>Etiqueta &lt;li&gt;</h4>
+            <p><strong>Cómo funciona:</strong> representa cada elemento que pertenece a una lista.</p>
+            <pre><code>&lt;ol&gt;
+    &lt;li&gt;Encender la computadora&lt;/li&gt;
+    &lt;li&gt;Abrir Visual Studio Code&lt;/li&gt;
+    &lt;li&gt;Crear un archivo HTML&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+            <p><code>&lt;ol&gt;</code> abre la lista; cada <code>&lt;li&gt;</code> agrega un paso; <code>&lt;/ol&gt;</code> termina la lista.</p>
+            <div class="ejemplo-resultado"><ol><li>Encender la computadora</li><li>Abrir Visual Studio Code</li><li>Crear un archivo HTML</li></ol></div>
+
+            <h3>Lección 20: Listas desordenadas — &lt;ul&gt; y &lt;li&gt;</h3>
+            <p><strong>Etiqueta &lt;ul&gt;:</strong> crea una lista en la que el orden no es lo importante. El navegador suele mostrar viñetas.</p>
+            <p><strong>Etiqueta &lt;li&gt;:</strong> crea cada elemento de la lista, igual que en una lista ordenada.</p>
+            <pre><code>&lt;ul&gt;
+    &lt;li&gt;HTML&lt;/li&gt;
+    &lt;li&gt;CSS&lt;/li&gt;
+    &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+            <div class="ejemplo-resultado"><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+
+            <h3>Lección 21: Listas de descripción — &lt;dl&gt;, &lt;dt&gt; y &lt;dd&gt;</h3>
+            <p><strong><code>&lt;dl&gt;</code>:</strong> agrupa una lista de términos y sus descripciones.</p>
+            <p><strong><code>&lt;dt&gt;</code>:</strong> representa el término o nombre que se va a explicar.</p>
+            <p><strong><code>&lt;dd&gt;</code>:</strong> contiene la descripción o explicación del término.</p>
+            <pre><code>&lt;dl&gt;
+    &lt;dt&gt;HTML&lt;/dt&gt;
+    &lt;dd&gt;Lenguaje que estructura el contenido web.&lt;/dd&gt;
+    &lt;dt&gt;CSS&lt;/dt&gt;
+    &lt;dd&gt;Lenguaje que define la presentación visual.&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+            <div class="ejemplo-resultado"><dl><dt>HTML</dt><dd>Lenguaje que estructura el contenido web.</dd><dt>CSS</dt><dd>Lenguaje que define la presentación visual.</dd></dl></div>
+
+            <h3>Lección 22: Crear tablas</h3>
+            <p><strong><code>&lt;table&gt;</code>:</strong> crea la tabla completa.</p>
+            <p><strong><code>&lt;tr&gt;</code>:</strong> crea una fila.</p>
+            <p><strong><code>&lt;th&gt;</code>:</strong> crea una celda que funciona como encabezado de columna o fila.</p>
+            <p><strong><code>&lt;td&gt;</code>:</strong> crea una celda con datos.</p>
+            <pre><code>&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Lenguaje&lt;/th&gt;
+        &lt;th&gt;Uso&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;HTML&lt;/td&gt;
+        &lt;td&gt;Estructura&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+            <p>El navegador coloca las celdas de cada <code>&lt;tr&gt;</code> en una misma fila. Las celdas <code>&lt;th&gt;</code> identifican encabezados y las <code>&lt;td&gt;</code> contienen los datos.</p>
+            <div class="ejemplo-resultado"><table><tr><th>Lenguaje</th><th>Uso</th></tr><tr><td>HTML</td><td>Estructura</td></tr></table></div>
+
+            <h3>Lección 23: Combinar celdas — colspan y rowspan</h3>
+            <p><strong><code>colspan</code>:</strong> indica cuántas columnas debe ocupar una celda.</p>
+            <p><strong><code>rowspan</code>:</strong> indica cuántas filas debe ocupar una celda.</p>
+            <pre><code>&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th colspan="2"&gt;Datos del estudiante&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Nombre&lt;/td&gt;
+        &lt;td&gt;Ana&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+            <p>El valor <code>2</code> hace que la celda del encabezado ocupe dos columnas. Estos atributos se escriben en una celda <code>&lt;td&gt;</code> o <code>&lt;th&gt;</code>.</p>
+        </section>
+
+        <section id="formularios">
+            <h2>MÓDULO 5: Formularios</h2>
+            <p>Los formularios permiten que una persona escriba, seleccione o envíe información. HTML ofrece distintos controles para cada tipo de dato.</p>
+
+            <h3>Lección 24: Formulario — etiqueta &lt;form&gt;</h3>
+            <p><strong>Cómo funciona:</strong> agrupa campos y controles que forman un formulario. Al enviarlo, el navegador prepara los datos para mandarlos al destino configurado.</p>
+            <pre><code>&lt;form action="/registro" method="post"&gt;
+    &lt;label for="nombre"&gt;Nombre:&lt;/label&gt;
+    &lt;input type="text" id="nombre" name="nombre"&gt;
+    &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+            <ul><li><code>action</code>: dirección que recibirá los datos.</li><li><code>method</code>: método HTTP utilizado para enviarlos; <code>post</code> suele usarse para enviar datos que no van en la dirección.</li><li><code>name</code>: nombre con el que se identifica el dato enviado.</li></ul>
+            <p>Para que el envío funcione realmente, el sitio necesita un servidor o servicio que reciba y procese esos datos. HTML por sí solo no guarda registros en una base de datos.</p>
+
+            <h3>Lección 25: Campos de entrada — etiqueta &lt;input&gt;</h3>
+            <p><strong>Cómo funciona:</strong> crea un control de entrada. El atributo <code>type</code> determina qué clase de dato puede introducirse.</p>
+            <h4>type="text"</h4>
+            <p>Permite escribir texto de una sola línea, como un nombre.</p>
+            <pre><code>&lt;input type="text" name="nombre" placeholder="Escribe tu nombre"&gt;</code></pre>
+            <h4>type="email"</h4>
+            <p>Permite introducir una dirección de correo y el navegador puede comprobar que tenga un formato de correo válido.</p>
+            <pre><code>&lt;input type="email" name="correo" placeholder="nombre@ejemplo.com"&gt;</code></pre>
+            <h4>type="password"</h4>
+            <p>Oculta visualmente los caracteres mientras se escribe una contraseña. Esto no cifra ni envía la contraseña de forma segura por sí solo.</p>
+            <pre><code>&lt;input type="password" name="clave"&gt;</code></pre>
+            <h4>type="number"</h4>
+            <p>Permite introducir un valor numérico y puede mostrar controles para aumentar o disminuirlo.</p>
+            <pre><code>&lt;input type="number" name="edad" min="1" max="120"&gt;</code></pre>
+            <h4>type="date"</h4>
+            <p>Permite seleccionar una fecha mediante el control de fecha que ofrece el navegador.</p>
+            <pre><code>&lt;input type="date" name="fecha"&gt;</code></pre>
+
+            <h3>Lección 26: Etiqueta &lt;label&gt;</h3>
+            <p><strong>Cómo funciona:</strong> muestra el nombre o la instrucción de un campo. Su atributo <code>for</code> debe coincidir con el <code>id</code> del control relacionado. Al pulsar el texto de la etiqueta, el navegador enfoca ese campo.</p>
+            <pre><code>&lt;label for="nombre"&gt;Nombre:&lt;/label&gt;
+&lt;input type="text" id="nombre" name="nombre"&gt;</code></pre>
+            <p><code>for="nombre"</code> conecta la etiqueta con <code>id="nombre"</code>. Es importante para la accesibilidad y para que el formulario sea más fácil de usar.</p>
+
+            <h3>Lección 27: Casillas y opciones</h3>
+            <h4>type="checkbox"</h4>
+            <p><strong>Cómo funciona:</strong> crea una casilla que puede marcarse o desmarcarse. Se usa cuando se pueden seleccionar varias opciones o activar una preferencia.</p>
+            <pre><code>&lt;label&gt;
+    &lt;input type="checkbox" name="intereses" value="html"&gt;
+    Me interesa HTML
+&lt;/label&gt;</code></pre>
+            <h4>type="radio"</h4>
+            <p><strong>Cómo funciona:</strong> crea una opción circular. Los controles radio que comparten el mismo atributo <code>name</code> forman un grupo y permiten elegir una opción de ese grupo.</p>
+            <pre><code>&lt;label&gt;&lt;input type="radio" name="nivel" value="inicial"&gt; Inicial&lt;/label&gt;
+&lt;label&gt;&lt;input type="radio" name="nivel" value="avanzado"&gt; Avanzado&lt;/label&gt;</code></pre>
+            <p>Si los dos controles tienen <code>name="nivel"</code>, al seleccionar uno se desmarca el otro.</p>
+
+            <h3>Lección 28: Listas desplegables y texto largo</h3>
+            <h4>Etiqueta &lt;select&gt;</h4>
+            <p><strong>Cómo funciona:</strong> crea una lista desplegable para elegir una opción.</p>
+            <h4>Etiqueta &lt;option&gt;</h4>
+            <p><strong>Cómo funciona:</strong> define cada opción disponible dentro de <code>&lt;select&gt;</code>. El atributo <code>value</code> determina el valor que se envía.</p>
+            <pre><code>&lt;label for="curso"&gt;Elige un curso:&lt;/label&gt;
+&lt;select id="curso" name="curso"&gt;
+    &lt;option value="html"&gt;HTML&lt;/option&gt;
+    &lt;option value="css"&gt;CSS&lt;/option&gt;
+&lt;/select&gt;</code></pre>
+            <h4>Etiqueta &lt;textarea&gt;</h4>
+            <p><strong>Cómo funciona:</strong> crea un campo de varias líneas para escribir mensajes o descripciones largas. Los atributos <code>rows</code> y <code>cols</code> pueden definir su tamaño inicial.</p>
+            <pre><code>&lt;label for="mensaje"&gt;Mensaje:&lt;/label&gt;
+&lt;textarea id="mensaje" name="mensaje" rows="4"&gt;&lt;/textarea&gt;</code></pre>
+
+            <h3>Lección 29: Validación de formularios</h3>
+            <p>La validación permite comprobar ciertos requisitos antes de enviar un formulario. El navegador aplica estas reglas cuando el usuario intenta enviarlo.</p>
+            <h4>Atributo required</h4>
+            <p>Hace obligatorio completar el campo.</p>
+            <pre><code>&lt;input type="email" required&gt;</code></pre>
+            <h4>Atributo minlength</h4>
+            <p>Establece el número mínimo de caracteres para un campo de texto.</p>
+            <pre><code>&lt;input type="text" minlength="3"&gt;</code></pre>
+            <h4>Atributos min y max</h4>
+            <p>Establecen el valor numérico mínimo y máximo permitido.</p>
+            <pre><code>&lt;input type="number" min="1" max="100"&gt;</code></pre>
+            <p>Estas comprobaciones del navegador ayudan al usuario, pero un servidor también debe validar los datos que recibe.</p>
+        </section>
+
+        <section id="semantica">
+            <h2>MÓDULO 6: HTML semántico</h2>
+            <p>HTML semántico significa elegir etiquetas según el significado del contenido. Así el documento resulta más claro para los navegadores, buscadores, lectores de pantalla y otros desarrolladores.</p>
+
+            <h3>Lección 30: Encabezado y pie — &lt;header&gt; y &lt;footer&gt;</h3>
+            <h4>Etiqueta &lt;header&gt;</h4>
+            <p><strong>Cómo funciona:</strong> identifica el encabezado de una página o de una sección. Puede contener un título, un logotipo o información introductoria.</p>
+            <pre><code>&lt;header&gt;
+    &lt;h1&gt;Mi sitio web&lt;/h1&gt;
+    &lt;p&gt;Bienvenidos&lt;/p&gt;
+&lt;/header&gt;</code></pre>
+            <h4>Etiqueta &lt;footer&gt;</h4>
+            <p><strong>Cómo funciona:</strong> identifica el pie de una página o sección. Suele contener autoría, datos de contacto o información relacionada.</p>
+            <pre><code>&lt;footer&gt;
+    &lt;p&gt;© 2026 Mi sitio web&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+
+            <h3>Lección 31: Contenido principal y secciones — &lt;main&gt; y &lt;section&gt;</h3>
+            <h4>Etiqueta &lt;main&gt;</h4>
+            <p><strong>Cómo funciona:</strong> identifica el contenido principal y único de la página. Normalmente debe existir un solo <code>&lt;main&gt;</code> visible por documento.</p>
+            <h4>Etiqueta &lt;section&gt;</h4>
+            <p><strong>Cómo funciona:</strong> agrupa contenido relacionado que forma una sección temática. Generalmente debe tener un encabezado que explique el tema.</p>
+            <pre><code>&lt;main&gt;
+    &lt;section&gt;
+        &lt;h2&gt;Sobre nosotros&lt;/h2&gt;
+        &lt;p&gt;Conoce nuestro proyecto.&lt;/p&gt;
+    &lt;/section&gt;
+&lt;/main&gt;</code></pre>
+
+            <h3>Lección 32: Artículos y navegación — &lt;article&gt; y &lt;nav&gt;</h3>
+            <h4>Etiqueta &lt;article&gt;</h4>
+            <p><strong>Cómo funciona:</strong> agrupa contenido independiente que podría entenderse por sí solo, como una noticia, una publicación o una entrada de blog.</p>
+            <pre><code>&lt;article&gt;
+    &lt;h2&gt;Aprender HTML&lt;/h2&gt;
+    &lt;p&gt;HTML organiza el contenido de la web.&lt;/p&gt;
+&lt;/article&gt;</code></pre>
+            <h4>Etiqueta &lt;nav&gt;</h4>
+            <p><strong>Cómo funciona:</strong> identifica una zona importante de navegación que contiene enlaces para moverse por el sitio o por una página.</p>
+            <pre><code>&lt;nav&gt;
+    &lt;a href="#fundamentos"&gt;Fundamentos&lt;/a&gt;
+    &lt;a href="#textos"&gt;Textos&lt;/a&gt;
+&lt;/nav&gt;</code></pre>
+
+            <h3>Lección 33: Contenido complementario — &lt;aside&gt;</h3>
+            <p><strong>Cómo funciona:</strong> identifica información relacionada o complementaria al contenido principal, como una nota, una recomendación o una barra lateral.</p>
+            <pre><code>&lt;aside&gt;
+    &lt;h2&gt;Consejo&lt;/h2&gt;
+    &lt;p&gt;Practica un poco cada día.&lt;/p&gt;
+&lt;/aside&gt;</code></pre>
+        </section>
+
+        <section id="avanzado">
+            <h2>MÓDULO 7: HTML avanzado</h2>
+            <p>En este módulo aprenderás a insertar contenido multimedia, crear apartados desplegables y añadir información que describe el documento.</p>
+
+            <h3>Lección 34: Audio — &lt;audio&gt; y &lt;source&gt;</h3>
+            <h4>Etiqueta &lt;audio&gt;</h4>
+            <p><strong>Cómo funciona:</strong> crea un reproductor de audio dentro de la página. El atributo <code>controls</code> muestra los controles para reproducir, pausar y ajustar el sonido.</p>
+            <h4>Etiqueta &lt;source&gt;</h4>
+            <p><strong>Cómo funciona:</strong> indica un archivo multimedia que el navegador puede intentar reproducir. <code>src</code> contiene la ruta y <code>type</code> indica el formato.</p>
+            <pre><code>&lt;audio controls&gt;
+    &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+    Tu navegador no admite audio.
+&lt;/audio&gt;</code></pre>
+            <p>Debes colocar un archivo real llamado <code>audio.mp3</code> en la ruta indicada. El texto dentro de <code>audio</code> sirve como alternativa si el navegador no admite el elemento.</p>
+
+            <h3>Lección 35: Video — &lt;video&gt; y &lt;source&gt;</h3>
+            <h4>Etiqueta &lt;video&gt;</h4>
+            <p><strong>Cómo funciona:</strong> incorpora un reproductor de video. Puedes usar atributos como <code>controls</code> para mostrar controles y <code>width</code> para indicar el ancho.</p>
+            <h4>Etiqueta &lt;source&gt;</h4>
+            <p>Indica el archivo de video que el navegador debe intentar cargar y su tipo MIME.</p>
+            <pre><code>&lt;video controls width="400"&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+    Tu navegador no admite video.
+&lt;/video&gt;</code></pre>
+            <p>El archivo <code>video.mp4</code> debe existir en la ubicación indicada. Puedes añadir una imagen de portada con el atributo <code>poster</code>.</p>
+
+            <h3>Lección 36: Elementos interactivos — &lt;details&gt; y &lt;summary&gt;</h3>
+            <h4>Etiqueta &lt;details&gt;</h4>
+            <p><strong>Cómo funciona:</strong> crea un bloque que puede abrirse y cerrarse para mostrar u ocultar información.</p>
+            <h4>Etiqueta &lt;summary&gt;</h4>
+            <p><strong>Cómo funciona:</strong> establece el título visible que la persona pulsa para abrir o cerrar el bloque. Debe ser el primer elemento dentro de <code>&lt;details&gt;</code>.</p>
+            <pre><code>&lt;details&gt;
+    &lt;summary&gt;¿Qué es HTML?&lt;/summary&gt;
+    HTML organiza el contenido de una página web.
+&lt;/details&gt;</code></pre>
+            <div class="ejemplo-resultado"><details><summary>¿Qué es HTML?</summary><p>HTML organiza el contenido de una página web.</p></details></div>
+
+            <h3>Lección 37: Metadatos — etiqueta &lt;meta&gt;</h3>
+            <p>Los metadatos describen características del documento. Se colocan dentro de <code>&lt;head&gt;</code> y normalmente no aparecen como contenido dentro de la página.</p>
+            <h4>charset</h4>
+            <p><code>&lt;meta charset="UTF-8"&gt;</code> indica la codificación de caracteres para que se representen correctamente letras, tildes y símbolos.</p>
+            <h4>description</h4>
+            <p><code>&lt;meta name="description" content="Curso de HTML"&gt;</code> ofrece una descripción breve del contenido de la página. Algunos buscadores pueden utilizarla como resumen.</p>
+            <h4>viewport</h4>
+            <p><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code> configura el área de visualización para que el diseño pueda adaptarse a diferentes pantallas.</p>
+
+            <h3>Lección 38: Accesibilidad y buenas prácticas</h3>
+            <p>La accesibilidad consiste en crear páginas que puedan utilizar personas con distintas capacidades y diferentes formas de navegar.</p>
+            <ul>
+                <li>Utiliza encabezados en un orden lógico.</li>
+                <li>Escribe un texto <code>alt</code> útil para las imágenes informativas.</li>
+                <li>Relaciona cada <code>&lt;label&gt;</code> con su campo.</li>
+                <li>Elige etiquetas semánticas según el significado del contenido.</li>
+                <li>Usa enlaces y botones para sus funciones correspondientes.</li>
+                <li>Comprueba que puedas recorrer la página con el teclado.</li>
+                <li>Escribe código ordenado y mantén las etiquetas correctamente anidadas.</li>
+            </ul>
+        </section>
+
+        <section id="evaluacion">
+            <h2>MÓDULO 8: Evaluación y proyectos</h2>
+            <p>Ahora comprueba lo que has aprendido. Responde las preguntas y después realiza el proyecto final.</p>
+
+            <h3>Ejercicio 1</h3>
+            <p>¿Qué etiqueta se utiliza para crear un párrafo?</p>
+            <ul><li>A) <code>h1</code></li><li>B) <code>p</code></li><li>C) <code>img</code></li></ul>
+
+            <h3>Ejercicio 2</h3>
+            <p>¿Qué etiqueta permite insertar una imagen?</p>
+            <ul><li>A) <code>img</code></li><li>B) <code>table</code></li><li>C) <code>footer</code></li></ul>
+
+            <h3>Ejercicio 3</h3>
+            <p>¿Qué atributo indica la dirección de destino de un enlace?</p>
+            <ul><li>A) <code>src</code></li><li>B) <code>href</code></li><li>C) <code>alt</code></li></ul>
+
+            <h3>Ejercicio 4</h3>
+            <p>¿Qué etiqueta indica que un texto tiene importancia especial?</p>
+            <ul><li>A) <code>strong</code></li><li>B) <code>br</code></li><li>C) <code>small</code></li></ul>
+
+            <h3>Ejercicio 5</h3>
+            <p>¿Qué atributo conecta un <code>label</code> con un campo que tiene el mismo <code>id</code>?</p>
+            <ul><li>A) <code>src</code></li><li>B) <code>for</code></li><li>C) <code>width</code></li></ul>
+
+            <h3>Proyecto final: crea tu primera página informativa</h3>
+            <p>Construye una página sobre un tema que te guste. Debe incluir:</p>
+            <ul>
+                <li>Un título principal y al menos dos subtítulos.</li>
+                <li>Párrafos con información.</li>
+                <li>Una palabra importante con <code>strong</code> y una frase con <code>em</code>.</li>
+                <li>Una imagen con su atributo <code>alt</code>.</li>
+                <li>Un enlace a otra página.</li>
+                <li>Una lista ordenada o desordenada.</li>
+                <li>Una tabla sencilla.</li>
+                <li>Un formulario con etiquetas y campos.</li>
+                <li>Elementos semánticos como <code>header</code>, <code>main</code>, <code>section</code> y <code>footer</code>.</li>
+            </ul>
+            <h3>¡Felicidades!</h3>
+            <p>Has recorrido los fundamentos de HTML. La mejor manera de aprender es escribir los ejemplos, modificarlos y construir tus propios proyectos. Después podrás continuar con CSS y JavaScript.</p>
+        </section>
+
+        <section id="laboratorio">
+            <h2>Laboratorio de HTML</h2>
+            <p>En este espacio puedes escribir código HTML y observar el resultado sin salir de esta página. Prueba cambiar el texto, añadir etiquetas o crear una lista.</p>
+            <h3>Editor de código</h3>
+            <textarea id="editor-html" rows="12" spellcheck="false">&lt;h1&gt;Hola mundo&lt;/h1&gt;
+&lt;p&gt;Estoy aprendiendo HTML.&lt;/p&gt;
+&lt;strong&gt;Este texto es importante.&lt;/strong&gt;
+&lt;button&gt;Mi primer botón&lt;/button&gt;</textarea>
+            <button id="ejecutar-html" type="button">▶ Ejecutar código</button>
+            <h3>Resultado de tu código</h3>
+            <iframe id="vista-previa" title="Resultado del código HTML" sandbox></iframe>
+            <p>Consejo: cambia el contenido del editor y pulsa «Ejecutar código» para ver los cambios.</p>
+        </section>
+    </main>
+
+    <script src="js/html.js"></script>
+</body>
+</html>
